@@ -1,0 +1,187 @@
+{
+  "dataset": "MRL Eye Dataset 2018 (84,898 images, 37 subjects)",
+  "split": {
+    "test": {
+      "subjects": 8,
+      "images": 8662
+    },
+    "val": {
+      "subjects": 4,
+      "images": 9787
+    },
+    "train": {
+      "subjects": 25,
+      "images": 66449
+    }
+  },
+  "test_subjects": [
+    "s0006",
+    "s0021",
+    "s0013",
+    "s0010",
+    "s0023",
+    "s0027",
+    "s0028",
+    "s0005"
+  ],
+  "test": {
+    "accuracy": 0.9374278457631032,
+    "precision_closed": 0.9422436134764902,
+    "recall_closed": 0.956766917293233,
+    "f1_closed": 0.9494497295280732,
+    "roc_auc": 0.9765809834280494,
+    "confusion_matrix [[open->open, open->closed],[closed->open, closed->closed]]": [
+      [
+        3030,
+        312
+      ],
+      [
+        230,
+        5090
+      ]
+    ]
+  },
+  "test_accuracy_by_condition": {
+    "no glasses": {
+      "accuracy": 0.9639621087314663,
+      "images": 4856
+    },
+    "glasses": {
+      "accuracy": 0.9035733053074093,
+      "images": 3806
+    },
+    "no reflections": {
+      "accuracy": 0.9523809523809523,
+      "images": 6951
+    },
+    "low reflections": {
+      "accuracy": 0.949814126394052,
+      "images": 1076
+    },
+    "high reflections": {
+      "accuracy": 0.752755905511811,
+      "images": 635
+    },
+    "bad lighting": {
+      "accuracy": 0.9332820118039518,
+      "images": 7794
+    },
+    "good lighting": {
+      "accuracy": 0.9746543778801844,
+      "images": 868
+    },
+    "RealSense 640x480": {
+      "accuracy": 0.9374278457631032,
+      "images": 8662
+    }
+  },
+  "test_accuracy_by_subject": {
+    "s0006": {
+      "accuracy": 0.9841897233201581,
+      "images": 1012
+    },
+    "s0021": {
+      "accuracy": 0.7771023302938197,
+      "images": 987
+    },
+    "s0013": {
+      "accuracy": 0.9459084604715673,
+      "images": 3605
+    },
+    "s0010": {
+      "accuracy": 0.9674185463659147,
+      "images": 399
+    },
+    "s0023": {
+      "accuracy": 0.9923371647509579,
+      "images": 522
+    },
+    "s0027": {
+      "accuracy": 0.9263157894736842,
+      "images": 665
+    },
+    "s0028": {
+      "accuracy": 0.9741847826086957,
+      "images": 736
+    },
+    "s0005": {
+      "accuracy": 0.9646739130434783,
+      "images": 736
+    }
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.2942836558863308,
+      "val_acc": 0.9398181260856238,
+      "val_auc": 0.9697970559673444
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.1098751140167974,
+      "val_acc": 0.9286809032389906,
+      "val_auc": 0.9649645544418048
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.08122811588593,
+      "val_acc": 0.9012976397261674,
+      "val_auc": 0.9764795602056324
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.07036877599358962,
+      "val_acc": 0.9642382752631041,
+      "val_auc": 0.9807609776378121
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.06241352388991246,
+      "val_acc": 0.9676100950240114,
+      "val_auc": 0.9853589331402101
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.05571648682720887,
+      "val_acc": 0.9166240931848371,
+      "val_auc": 0.9756254255813966
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.051091566331584015,
+      "val_acc": 0.9192806784510065,
+      "val_auc": 0.9814050266916117
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.04654242360930528,
+      "val_acc": 0.9291917850209461,
+      "val_auc": 0.9817494542499617
+    },
+    {
+      "epoch": 9,
+      "train_loss": 0.04524018602612311,
+      "val_acc": 0.9625012772044549,
+      "val_auc": 0.9834534562543473
+    },
+    {
+      "epoch": 10,
+      "train_loss": 0.04183715635624123,
+      "val_acc": 0.9333810156329825,
+      "val_auc": 0.9819031512378361
+    },
+    {
+      "epoch": 11,
+      "train_loss": 0.03869968335717586,
+      "val_acc": 0.9465617656074384,
+      "val_auc": 0.9842046436150141
+    },
+    {
+      "epoch": 12,
+      "train_loss": 0.03692055287555493,
+      "val_acc": 0.9460508838254827,
+      "val_auc": 0.9844638786932236
+    }
+  ],
+  "params": 139297
+}
