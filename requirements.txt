@@ -1,0 +1,3 @@
+# Runtime: the app needs only OpenCV + NumPy (the CNN runs through OpenCV DNN)
+opencv-python>=5.1   # 5.1+ can list cameras by name
+numpy>=1.26
